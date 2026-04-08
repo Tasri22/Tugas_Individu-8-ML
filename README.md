@@ -152,7 +152,7 @@ cd opencv-part2
 
 ## 🎥 Video Presentasi
 
-Tonton penjelasan lengkap di YouTube:
+Tonton penjelasan lengkap di YouTube: https://youtu.be/UJ9gefq9ARc?si=HKbhwk1jIevL7_PP
 
 OpenCV Python Part 2  
 Image Crop, Resize, Blending & Color Conversion
